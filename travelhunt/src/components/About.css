@@ -1,0 +1,53 @@
+.about-container {
+  position: relative;
+  width: 100%;
+  height: 500vh; /* Ensures enough scrolling space */
+  background-color: black;
+}
+
+/* 🔹 Prevent early scrolling */
+.about-section {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* 🔹 Unlock scrolling when the last image is fully displayed */
+.about-section.locked {
+  position: fixed;
+  top: 0;
+}
+
+/* 🔹 Fixed Branding */
+.text-container {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 3;
+}
+
+.brand-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  font-style: italic;
+}
+
+/* 🔹 Image Display */
+.image-scroll-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.about-image {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  transition: opacity 0.8s ease-in-out;
+}
